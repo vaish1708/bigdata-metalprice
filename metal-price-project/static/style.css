@@ -1,0 +1,79 @@
+/* static/style.css */
+:root{
+  --bg: #0f1724;
+  --card: #0b1220;
+  --accent: #00b4d8;
+  --muted: #94a3b8;
+  --white: #eef2ff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(135deg, #071029 0%, #0f1724 100%);
+  font-family: Inter, Roboto, Arial, sans-serif;
+  color:var(--white);
+}
+.container{
+  width:920px;
+  max-width:95%;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:14px;
+  padding:28px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+  text-align:center;
+}
+h1{margin:0 0 18px 0; font-weight:600;}
+.controls{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:16px;
+}
+select, input[type="date"], button{
+  padding:10px 12px;
+  border-radius:8px;
+  border: none;
+  background: rgba(255,255,255,0.04);
+  color:var(--white);
+  outline:none;
+  min-width:160px;
+}
+/* Fix dropdown option colors */
+
+select option {
+    background-color: #0f1724;
+    color: white;
+}
+button{
+  background:linear-gradient(90deg,var(--accent), #7dd3fc);
+  color:#021126;
+  font-weight:600;
+  cursor:pointer;
+}
+button:disabled{opacity:0.5; cursor:not-allowed}
+.info{color:var(--muted); margin-bottom:10px}
+.plot-area{
+  display:flex;
+  justify-content:center;
+  margin:10px 0 18px 0;
+  padding:8px;
+  background: rgba(255,255,255,0.02);
+  border-radius:8px;
+}
+.plot-area img{
+  max-width:100%;
+  height:auto;
+  border-radius:6px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+}
+.result{
+  margin-top:14px;
+  font-size:18px;
+  color:var(--white);
+  font-weight:600;
+}
